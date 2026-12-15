@@ -12,7 +12,7 @@ html {
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: max(800px, 100vh);
+  min-height: 100vh;
   inline-size: 1200px;
   block-size: 100%;
   margin: 0;
@@ -46,11 +46,8 @@ ol {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 35%);
   gap: 30px;
-  width: 100%;
   max-width: 1200px;
-  padding: 133px 30px;
   align-items: end;
-  min-height: 800px;
 }
 
 /* Кастомный скроллбар */
@@ -80,7 +77,6 @@ ol {
   flex: 1;
   min-height: 0;
   min-width: 0;
-  overflow: hidden;
 }
 
 .result__video {
@@ -121,9 +117,7 @@ ol {
   cursor: pointer;
 }
 
-.search-form__label:has(.search-form__checkbox):hover
-  .search-form__checkbox
-  ~ .search-form__label-text {
+.search-form__label:hover .search-form__label-text {
   text-decoration: underline;
 }
 
@@ -133,7 +127,7 @@ ol {
   border-left: none;
   border-right: none;
   color: #fff;
-  background-color: #1b1919;
+  background-color: transparent;
   appearance: none;
   width: 225px;
   height: 27px;
@@ -146,7 +140,6 @@ ol {
 }
 
 .search-form__textfield:focus,
-.search-form__label:has(:focus),
 .search-form__textfield:focus-visible {
   outline: none;
 }
@@ -184,6 +177,7 @@ ol {
   background-color: transparent;
   border: 1px solid #fff;
   cursor: pointer;
+  min-height: 34px;
 }
 
 .button:hover {
@@ -200,11 +194,11 @@ ol {
 
 .button:focus-visible {
   outline: 1px solid #fff;
+  outline-offset: 2px;
 }
 
 .search-form__submit-button {
   width: 194px;
-  height: 34px;
   align-self: end;
   margin-left: auto;
 }
@@ -287,6 +281,7 @@ ol {
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: start;
   max-width: 100%;
+  width: 100%;
 }
 
 .content__video-card-description-container {
@@ -328,7 +323,6 @@ ol {
 
 .more-button {
   width: 100%;
-  height: 34px;
   flex-shrink: 0;
 }
 
