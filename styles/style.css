@@ -44,9 +44,10 @@ ol {
 
 .content {
   display: grid;
+  flex: 0 1 1140px;
   grid-template-columns: minmax(0, 1fr) minmax(0, 35%);
   gap: 30px;
-  max-width: 1200px;
+  max-width: 1140px;
   align-items: end;
 }
 
@@ -74,8 +75,9 @@ ol {
 
 .result__video-container {
   position: relative;
-  flex: 1;
-  min-height: 0;
+  display: grid;
+  width: 100%;
+  aspect-ratio: 711 / 386;
   min-width: 0;
 }
 
